@@ -16,3 +16,4 @@
 - [프로젝트 칸반](https://github.com/orgs/codestates-seb/projects/132/views/1?layout=board)
 - [사용자 요구사항 정의서](https://docs.google.com/spreadsheets/d/1ZA9mCB5WXTskfLvBpTBq7UUE-nl5XzLY/edit#gid=836436017)
 - [API 명세서]()
+- [ERD]()
