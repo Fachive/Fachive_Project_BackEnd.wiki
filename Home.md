@@ -16,5 +16,7 @@
 - [프로젝트 마일스톤](https://github.com/codestates-seb/seb39_main_004/milestones)
 - [프로젝트 칸반](https://github.com/orgs/codestates-seb/projects/132/views/1?layout=board)
 - [사용자 요구사항 정의서](https://docs.google.com/spreadsheets/d/1ZA9mCB5WXTskfLvBpTBq7UUE-nl5XzLY/edit#gid=751457493)
+- [Wireframe](https://www.figma.com/file/tx55lGjGlU9Mqv7ST9Rlx3/wireframe?node-id=0%3A1)
+- [User Flow](https://www.figma.com/file/zwC5OOWdJZvlZFHx4gfjLx/user-flow?node-id=0%3A1)
 - [API 명세서]()
 - [ERD]()
