@@ -69,5 +69,5 @@ const obj = {
 - 클래스명은 kebab case 방식을 채택한다.
 
 ## 참고자료
-[Toast UI 코딩 컨벤션](https://ui.toast.com/fe-guide/ko_CODING-CONVENTION)
+[Toast UI 코딩 컨벤션](https://ui.toast.com/fe-guide/ko_CODING-CONVENTION)   
 [ckan CSS coding standards](https://docs.ckan.org/en/2.9/contributing/css.html)
