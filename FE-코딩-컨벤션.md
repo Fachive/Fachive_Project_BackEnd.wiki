@@ -66,7 +66,8 @@ const obj = {
 - 텍스트는 상대 단위 rem으로 정의한다.
 - CSS 속성이 1개인 경우에만 한 줄 정의를 허용하며, 2개 이상일 경우에는 개행을 강제한다.
 - CSS 정의 시 구분 콜론 앞은 공백을 허용하지 않으며 콜론 뒤는 항상 공백을 강제한다.
-- 클래스명은 kebab case 방식을 채택한다.
+- 컴포넌트 명은 S + Pascal Case 방식을 채택한다.
+- 클래스 명은 Kebab Case 방식을 채택한다.
 
 ## 참고자료
 [Toast UI 코딩 컨벤션](https://ui.toast.com/fe-guide/ko_CODING-CONVENTION)   
