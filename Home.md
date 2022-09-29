@@ -20,4 +20,6 @@
 - [User Flow](https://www.figma.com/file/zwC5OOWdJZvlZFHx4gfjLx/user-flow?node-id=0%3A1)
 - [기술 스택 및 버전](https://github.com/codestates-seb/seb39_main_004/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EB%B0%8F-%EB%B2%84%EC%A0%84-%EC%A0%95%EC%9D%98)
 - [API 명세서]()
-- [ERD]()
+- [ERD](
+![image](https://user-images.githubusercontent.com/59650985/193082472-51bbb18f-fe7d-470e-9a96-d7e092361a33.png)
+)
