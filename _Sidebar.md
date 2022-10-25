@@ -10,5 +10,4 @@
 - [Wireframe](https://www.figma.com/file/tx55lGjGlU9Mqv7ST9Rlx3/wireframe?node-id=0%3A1)
 - [User Flow](https://www.figma.com/file/zwC5OOWdJZvlZFHx4gfjLx/user-flow?node-id=0%3A1)
 - [기술 스택 및 버전](https://github.com/codestates-seb/seb39_main_004/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EB%B0%8F-%EB%B2%84%EC%A0%84-%EC%A0%95%EC%9D%98)
-- [API 명세서]()
-- [ERD]()
+- [발표 문서](https://codestates.notion.site/39-Team004-MMZ-d2ae40dee2f349ee8b79d12fd61314ae)
