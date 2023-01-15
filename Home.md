@@ -10,7 +10,7 @@
 ## 😊 팀 규칙
 - [Git 브랜치 전략](https://www.naver.com/)
 - [Git 커밋 컨벤션](https://www.naver.com/)
-- [FE 코딩 컨벤션](https://www.naver.com/)
+- [BE 코딩 컨벤션](https://www.naver.com/)
 
 ## 📑 팀 문서
 - [프로젝트 마일스톤](https://www.naver.com/)
