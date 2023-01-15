@@ -1,7 +1,7 @@
 # Fachive 프로젝트에 오신 것을 환영합니다!
 > 프로젝트 기간 : 2022.12.26 ~
 
-## 👨‍👨‍👧‍👧 팀원
+## 😁 팀원
 |Backend (팀장)|Frontend|Backend|Frontend|
 |:---:|:---:|:---:|:---:|
 |<img src="https://avatars.githubusercontent.com/u/102145207?s=400&v=4" width=150px alt="찬일"/>|<img src="https://avatars.githubusercontent.com/u/62174495?v=4" width=150px alt="주완"/>|<img src="https://avatars.githubusercontent.com/u/96905460?v=4" width=150px alt="진은"/>|<img src="https://avatars.githubusercontent.com/u/109638284?v=4" width=150px alt="민규"/>|
