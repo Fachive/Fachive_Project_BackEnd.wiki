@@ -4,7 +4,7 @@
 ## 👨‍👨‍👧‍👧 팀원
 |Backend (팀장)|Frontend|Backend|Frontend|
 |:---:|:---:|:---:|:---:|
-|<img src="https://avatars.githubusercontent.com/u/102145207?s=400&v=4" width=150px alt="찬일"/>|<img src="https://avatars.githubusercontent.com/u/56382387?v=4" width=150px alt="주완"/>|<img src="https://avatars.githubusercontent.com/u/90553688?v=4" width=150px alt="진은"/>|<img src="https://avatars.githubusercontent.com/u/104341003?v=4" width=150px alt="민규"/>|
+|<img src="https://avatars.githubusercontent.com/u/102145207?s=400&v=4" width=150px alt="찬일"/>|<img src="https://avatars.githubusercontent.com/u/62174495?v=4" width=150px alt="주완"/>|<img src="https://avatars.githubusercontent.com/u/96905460?v=4" width=150px alt="진은"/>|<img src="https://avatars.githubusercontent.com/u/109638284?v=4" width=150px alt="민규"/>|
 |[임찬일](https://github.com/Akkuchan)|[홍주완](https://github.com/vjvl95)|[박진은](https://github.com/JinEunPark)|[박민규](https://github.com/kyle970320)|
 
 ## 😊 팀 규칙
