@@ -12,6 +12,9 @@
 - PR 제목 : 이슈 제목과 동일하게 작성
 - PR 내용 : 1. 작업내용 2. 주의사항
 - 파트 별 팀원들에게 리뷰를 모두 받으면 직접 본인의 PR 머지 후 다시 쓰지 않을 브랜치는 삭제
+> - Main branch 에 PR 혹은 push 전에 자신 repo 에서 CI action 생성해고 build test 하고 진행할 것
+***
+
 
 ## 참고 자료
 - [우아한 형제들 기술 블로그](https://techblog.woowahan.com/2553/)
