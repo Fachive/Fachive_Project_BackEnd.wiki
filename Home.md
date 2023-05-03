@@ -8,7 +8,7 @@
 |[임찬일](https://github.com/Akkuchan)|[홍주완](https://github.com/vjvl95)|[박진은](https://github.com/JinEunPark)|[박민규](https://github.com/kyle970320)|
 
 ## 😊 팀 규칙
-- [Git 브랜치 전략](https://www.naver.com/)
+- [Git 브랜치 전략](https://github.com/Fachive/Fachive_Project_BackEnd/wiki/Git-Branch-%EC%A0%84%EB%9E%B5)
 - [Git 커밋 컨벤션](https://www.naver.com/)
 - [BE 코딩 컨벤션](https://www.naver.com/)
 
