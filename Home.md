@@ -10,7 +10,7 @@
 ## 😊 팀 규칙
 - [Git 브랜치 전략](https://github.com/Fachive/Fachive_Project_BackEnd/wiki/Git-Branch-%EC%A0%84%EB%9E%B5)
 - [Git 커밋 컨벤션](https://github.com/Fachive/Fachive_Project_BackEnd/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-%F0%9F%98%95)
-- [BE 코딩 컨벤션](https://www.naver.com/)
+- [BE 코딩 컨벤션](https://github.com/Fachive/Fachive_Project_BackEnd/wiki/BE-coding-convention-%F0%9F%A5%B8)
 
 ## 📑 팀 문서
 - [프로젝트 마일스톤](https://www.naver.com/)
