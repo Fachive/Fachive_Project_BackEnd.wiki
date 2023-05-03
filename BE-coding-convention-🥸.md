@@ -1,0 +1,6 @@
+- 변수명은 model- Entity, DTO - dto 라는 postfix 를 사용해서 작성한다.
+- 할당되지 않는 변수는 과감하게 삭제한다.
+- Entity 에서의 비지니스 로직 구현은 지양한다.
+- 변수명을 작성할 때는 의미를 요약하지 말것!
+- service layer 에서 mapper 를 이용한 dto 변환을 적용할 것
+- persistContext 를 service layer 에서 끝낼것
